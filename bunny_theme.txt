@@ -1,0 +1,34 @@
+{
+  "name": "Lapin",
+  "description": "🐰",
+  "authors": [{ "name": "DIEU_DES_LAPINS" }],
+  "spec": 2,
+  "background": {
+    "url": "https://TON-LIEN-IMAGE.png",
+    "blur": 2,
+    "alpha": 0.6
+  },
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#2A1F2666", "#FFF5F066"],
+    "BACKGROUND_SECONDARY": ["#241A2066", "#FFE9E466"],
+    "BACKGROUND_SECONDARY_ALT": ["#1E151B66", "#FFDFD966"],
+    "BACKGROUND_TERTIARY": ["#190F1666", "#FFD3CC66"],
+    "BACKGROUND_FLOATING": ["#33252DE6", "#FFFFFFE6"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#2A1F2600", "#FFF5F000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#241A2066", "#FFE9E466"],
+    "BACKGROUND_NESTED_FLOATING": ["#33252D99", "#FFFFFF99"],
+    "CHAT_BACKGROUND": ["#2A1F2600", "#FFF5F000"],
+    "TEXT_NORMAL": ["#FFE9EE", "#4A2C3A"],
+    "TEXT_MUTED": ["#C9A3B1", "#9A6F80"],
+    "TEXT_LINK": ["#FF9E5E", "#E8782A"],
+    "HEADER_PRIMARY": ["#FFC8DD", "#C2527A"],
+    "INTERACTIVE_NORMAL": ["#E6A9BF", "#9A6F80"],
+    "INTERACTIVE_HOVER": ["#FFC8DD", "#C2527A"],
+    "INTERACTIVE_ACTIVE": ["#FFFFFF", "#4A2C3A"]
+  },
+  "rawColors": {
+    "BRAND_500": "#FF8FB7",
+    "BRAND_560": "#FF73A6",
+    "BRAND_600": "#E8588F"
+  }
+}
