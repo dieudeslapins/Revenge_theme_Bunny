@@ -1,10 +1,10 @@
 {
-  "name": "Lapin",
+  "name": "bunny_theme",
   "description": "🐰",
   "authors": [{ "name": "DIEU_DES_LAPINS" }],
   "spec": 2,
   "background": {
-    "url": "https://raw.githubusercontent.com/dieudeslapins/Revenge_theme_Bunny/main/faa3b55c13493448_upscaled.jpg",
+    "url": "https://raw.githubusercontent.com/dieudeslapins/Revenge_theme_Bunny/main/MOBILE-Bunny-Girl.mp4",
     "blur": 2,
     "alpha": 0.6
   },
