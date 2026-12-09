@@ -1,12 +1,12 @@
 {
   "name": "bunny_theme",
-  "description": "🐰",
+  "description": "Create by DIEU_DES_LAPINS",
   "authors": [{ "name": "DIEU_DES_LAPINS" }],
   "spec": 2,
   "background": {
     "url": "https://raw.githubusercontent.com/dieudeslapins/Revenge_theme_Bunny/main/MOBILE-Bunny-Girl.gif",
-    "blur": 2,
-    "alpha": 0.6
+    "blur": 0,
+    "alpha": 1
   },
   "semanticColors": {
     "BACKGROUND_PRIMARY": ["#2A1F2666", "#FFF5F066"],
